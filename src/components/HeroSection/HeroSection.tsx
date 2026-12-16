@@ -85,7 +85,7 @@ export const HeroSection = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            I am a Full Stack Developer with 3 years of experience building and maintaining responsive web applications, ERP/CRM modules, and SaaS workflows. I specialize in React, JavaScript, Node.js, REST APIs, MongoDB, and PostgreSQL — with hands-on experience in authentication, Razorpay integration, third-party APIs, and deployment on AWS & Render.
+            I am a Full Stack Developer with 2 years of experience building and maintaining responsive web applications, ERP/CRM modules, and SaaS workflows. I specialize in React, JavaScript, Node.js, REST APIs, MongoDB, and PostgreSQL — with hands-on experience in authentication, Razorpay integration, third-party APIs, and deployment on AWS & Render.
           </motion.p>
 
           <motion.div 
@@ -185,7 +185,7 @@ export const HeroSection = () => {
                   </div>
                   <div>
                     <span className="text-muted-foreground block text-[9px] uppercase tracking-widest font-bold">Experience</span>
-                    <span className="font-bold text-foreground text-xs">3 Years</span>
+                    <span className="font-bold text-foreground text-xs">2 Years</span>
                   </div>
                   <div>
                     <span className="text-muted-foreground block text-[9px] uppercase tracking-widest font-bold">Status</span>
