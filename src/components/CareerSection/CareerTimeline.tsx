@@ -10,7 +10,7 @@ import {
 export const CareerTimeline = () => {
   const careerEvents = [
     {
-      title: "Full Stack Developer — AgRaz LLP (3 Years)",
+      title: "Full Stack Developer — AgRaz LLP (2 Years)",
       description:
         "Develop and maintain responsive web interfaces with React.js, JavaScript, HTML5, CSS3, Bootstrap and Material UI. Build backend functionality and RESTful APIs with Node.js, and work with MongoDB & PostgreSQL for data modelling, storage and retrieval.",
       icon: <Globe className="h-4 w-4 mr-2 text-primary" />,
@@ -47,7 +47,7 @@ export const CareerTimeline = () => {
       <ScrollTimeline
         events={careerEvents}
         title="Professional Experience"
-        subtitle="Full Stack Developer with 3 years at AgRaz LLP — building responsive web apps, ERP/CRM modules, and SaaS workflows with React, Node.js, REST APIs, MongoDB & PostgreSQL."
+        subtitle="Full Stack Developer with 2 years at AgRaz LLP — building responsive web apps, ERP/CRM modules, and SaaS workflows with React, Node.js, REST APIs, MongoDB & PostgreSQL."
         animationOrder="staggered"
         cardAlignment="alternating"
         cardVariant="elevated"
