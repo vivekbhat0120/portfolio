@@ -16,7 +16,7 @@ export const AboutSection = () => {
               Passionate about <span className="text-gradient-primary">Digital Excellence</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Full Stack Developer with 3 years of experience at AgRaz LLP building responsive web
+              Full Stack Developer with 2 years of experience at AgRaz LLP building responsive web
               applications, ERP/CRM modules, and SaaS workflows. Hands-on with React.js, JavaScript (ES6+),
               HTML5, CSS3, SCSS/SASS, Bootstrap, and Material UI on the frontend, and Node.js, REST APIs,
               MongoDB, and PostgreSQL on the backend. Experienced in Firebase Authentication, Google Sign-In,
